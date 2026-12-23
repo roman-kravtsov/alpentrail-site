@@ -16,6 +16,8 @@ Open Settings in the game and tap "Restore purchases". Use the Apple Account you
 
 Apple handles refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
+If you live in the EU, you can also withdraw from the purchase within 14 days, unless you gave up that right when you bought it. Open your purchase history in your Apple Account and select the order.
+
 ## How do I remove a trail?
 
 Tap it once to select it, then tap it again. You get its ink back.

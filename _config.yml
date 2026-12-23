@@ -8,7 +8,10 @@ contact:
   country_de: ""      # Country, in German
   email: ""           # Support address
   phone: ""           # Phone number
-  tax_id: ""          # VAT or business ID; the line is hidden while empty
+  # Fill in only an ID you really have; an empty one is left out of the page.
+  # Never enter your personal tax ID (Steuer-ID) or your tax number (Steuernummer).
+  vat_id: ""          # USt-IdNr., starts with DE
+  business_id: ""     # W-IdNr., starts with DE and ends in a dash and five digits
   email_provider: ""  # Who runs the mailbox, for example "Google (Gmail)"
 
 keep_months: 12       # How long support emails are kept

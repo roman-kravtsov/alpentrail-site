@@ -16,6 +16,8 @@ Schreib an {% include field.html key="email" gap="email" %}. Nenne bitte dein iP
 
 Erstattungen laufen über Apple. Du beantragst sie auf [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
+In der EU kannst du den Kauf auch innerhalb von 14 Tagen widerrufen, außer du hast beim Kauf auf dieses Recht verzichtet. Öffne dazu in deinem Apple Account die Kaufhistorie, wähle die Bestellung und dann „Transaktion widerrufen“.
+
 ## Wie entferne ich einen Weg?
 
 Tippe ihn einmal an, um ihn auszuwählen, und dann noch einmal. Du bekommst die Tinte zurück.

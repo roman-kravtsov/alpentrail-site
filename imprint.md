@@ -12,6 +12,9 @@ Information according to § 5 DDG (German Digital Services Act)
 
 Email: {% include field.html key="email" gap="email" %}<br>
 Phone: {% include field.html key="phone" gap="phone" %}
-{% if site.contact.tax_id != "" %}
-VAT or business ID: {{ site.contact.tax_id }}
+{% if site.contact.vat_id != "" %}
+VAT ID: {{ site.contact.vat_id }}
+{% endif %}
+{% if site.contact.business_id != "" %}
+Business ID (W-IdNr.): {{ site.contact.business_id }}
 {% endif %}
