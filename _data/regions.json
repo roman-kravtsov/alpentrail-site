@@ -1,0 +1,123 @@
+[
+ {
+  "file": "allgaeu.json",
+  "en": "Allgäu",
+  "de": "Allgäu",
+  "places": [
+   {
+    "shown": "Berggasthof Gaisalpe",
+    "osm": "Berggasthof Gaisalpe",
+    "type": "way",
+    "id": 97244150
+   },
+   {
+    "shown": "Hofhütte Seealpe",
+    "osm": "Hofhütte Seealpe",
+    "type": "way",
+    "id": 168908165
+   }
+  ]
+ },
+ {
+  "file": "berchtesgaden.json",
+  "en": "Berchtesgaden",
+  "de": "Berchtesgaden",
+  "places": [
+   {
+    "shown": "Echostüberl",
+    "osm": "Gaststätte Echostüberl",
+    "type": "way",
+    "id": 169138469
+   },
+   {
+    "shown": "Büchsenalm",
+    "osm": "Büchsenalm",
+    "type": "way",
+    "id": 190411673
+   }
+  ]
+ },
+ {
+  "file": "dolomites.json",
+  "en": "Dolomites",
+  "de": "Dolomiten",
+  "places": [
+   {
+    "shown": "Alla Baita",
+    "osm": "Ristorante Alla Baita",
+    "type": "way",
+    "id": 200785772
+   }
+  ]
+ },
+ {
+  "file": "karwendel.json",
+  "en": "Karwendel",
+  "de": "Karwendel",
+  "places": [
+   {
+    "shown": "Scharnitzer Alm",
+    "osm": "Scharnitzer Alm",
+    "type": "way",
+    "id": 119164440
+   }
+  ]
+ },
+ {
+  "file": "marmolada.json",
+  "en": "Marmolada",
+  "de": "Marmolada",
+  "places": [
+   {
+    "shown": "Hotel Alpenrose",
+    "osm": "Hotel Alpenrose",
+    "type": "way",
+    "id": 469171443
+   },
+   {
+    "shown": "Rifugio Luigi Gorza",
+    "osm": "Rifugio Luigi Gorza",
+    "type": "way",
+    "id": 199519380
+   }
+  ]
+ },
+ {
+  "file": "walchensee.json",
+  "en": "Walchensee",
+  "de": "Walchensee",
+  "places": [
+   {
+    "shown": "Hotel Sonnenspitz",
+    "osm": "Hotel Sonnenspitz",
+    "type": "way",
+    "id": 445767500
+   },
+   {
+    "shown": "Jocheralm",
+    "osm": "Jocheralm",
+    "type": "way",
+    "id": 45179690
+   },
+   {
+    "shown": "Heimgartenhütte",
+    "osm": "Heimgartenhütte",
+    "type": "node",
+    "id": 528926491
+   }
+  ]
+ },
+ {
+  "file": "zugspitze.json",
+  "en": "Zugspitze",
+  "de": "Zugspitze",
+  "places": [
+   {
+    "shown": "Lenz'n-Hütte",
+    "osm": "Lenz'n-Hütte",
+    "type": "node",
+    "id": 943979741
+   }
+  ]
+ }
+]

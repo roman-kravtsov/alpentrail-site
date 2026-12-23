@@ -1,0 +1,36 @@
+{
+ "licence": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+ "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-23",
+ "note": "Every OpenStreetMap place whose name the game uses in this region. \"alpentrail\" says which hut shows it.",
+ "elements": [
+  {
+   "type": "way",
+   "id": 169138469,
+   "lat": 47.5871,
+   "lon": 12.98611,
+   "tags": {
+    "name": "Gaststätte Echostüberl"
+   },
+   "alpentrail": {
+    "valley": "koenigssee",
+    "place": "beech_hut",
+    "shown_as": "Echostüberl"
+   }
+  },
+  {
+   "type": "way",
+   "id": 190411673,
+   "lat": 47.56849,
+   "lon": 13.0043,
+   "tags": {
+    "name": "Büchsenalm"
+   },
+   "alpentrail": {
+    "valley": "jenner",
+    "place": "spruce_hut",
+    "shown_as": "Büchsenalm"
+   }
+  }
+ ]
+}

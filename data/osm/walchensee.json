@@ -1,0 +1,50 @@
+{
+ "licence": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+ "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-23",
+ "note": "Every OpenStreetMap place whose name the game uses in this region. \"alpentrail\" says which hut shows it.",
+ "elements": [
+  {
+   "type": "way",
+   "id": 445767500,
+   "lat": 47.65497,
+   "lon": 11.36558,
+   "tags": {
+    "name": "Hotel Sonnenspitz"
+   },
+   "alpentrail": {
+    "valley": "kochelsee",
+    "place": "lainbach_hut",
+    "shown_as": "Hotel Sonnenspitz"
+   }
+  },
+  {
+   "type": "way",
+   "id": 45179690,
+   "lat": 47.62211,
+   "lon": 11.37263,
+   "tags": {
+    "name": "Jocheralm"
+   },
+   "alpentrail": {
+    "valley": "jochberg",
+    "place": "alm_hut",
+    "shown_as": "Jocheralm"
+   }
+  },
+  {
+   "type": "node",
+   "id": 528926491,
+   "lat": 47.61203,
+   "lon": 11.28036,
+   "tags": {
+    "name": "Heimgartenhütte"
+   },
+   "alpentrail": {
+    "valley": "heimgarten",
+    "place": "heimgarten_hut",
+    "shown_as": "Heimgartenhütte"
+   }
+  }
+ ]
+}

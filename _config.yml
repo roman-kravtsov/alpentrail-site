@@ -1,0 +1,19 @@
+# Everything about you lives here. Empty values show up on the pages as
+# highlighted gaps, so nothing is published by accident without being noticed.
+contact:
+  name: ""            # Full name
+  street: ""          # Street and house number
+  city: ""            # Postcode and town
+  country: ""         # Country, in English
+  country_de: ""      # Country, in German
+  email: ""           # Support address
+  phone: ""           # Phone number
+  tax_id: ""          # VAT or business ID; the line is hidden while empty
+  email_provider: ""  # Who runs the mailbox, for example "Google (Gmail)"
+
+keep_months: 12       # How long support emails are kept
+reply_days: 3         # Usual answer time in working days
+
+title: Alpentrail
+baseurl: "/alpentrail-site"
+exclude: [README.md]

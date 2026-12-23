@@ -1,0 +1,22 @@
+{
+ "licence": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+ "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-23",
+ "note": "Every OpenStreetMap place whose name the game uses in this region. \"alpentrail\" says which hut shows it.",
+ "elements": [
+  {
+   "type": "way",
+   "id": 119164440,
+   "lat": 47.37987,
+   "lon": 11.28509,
+   "tags": {
+    "name": "Scharnitzer Alm"
+   },
+   "alpentrail": {
+    "valley": "scharnitz",
+    "place": "pine_hut",
+    "shown_as": "Scharnitzer Alm"
+   }
+  }
+ ]
+}

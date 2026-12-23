@@ -1,0 +1,36 @@
+{
+ "licence": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+ "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-23",
+ "note": "Every OpenStreetMap place whose name the game uses in this region. \"alpentrail\" says which hut shows it.",
+ "elements": [
+  {
+   "type": "way",
+   "id": 469171443,
+   "lat": 46.49578,
+   "lon": 11.86799,
+   "tags": {
+    "name": "Hotel Alpenrose"
+   },
+   "alpentrail": {
+    "valley": "porta_vescovo",
+    "place": "alm_hut",
+    "shown_as": "Hotel Alpenrose"
+   }
+  },
+  {
+   "type": "way",
+   "id": 199519380,
+   "lat": 46.47304,
+   "lon": 11.86802,
+   "tags": {
+    "name": "Rifugio Luigi Gorza"
+   },
+   "alpentrail": {
+    "valley": "porta_vescovo",
+    "place": "padon_hut",
+    "shown_as": "Rifugio Luigi Gorza"
+   }
+  }
+ ]
+}

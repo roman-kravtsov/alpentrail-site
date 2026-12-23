@@ -1,0 +1,22 @@
+{
+ "licence": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+ "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+ "retrieved": "2026-12-23",
+ "note": "Every OpenStreetMap place whose name the game uses in this region. \"alpentrail\" says which hut shows it.",
+ "elements": [
+  {
+   "type": "way",
+   "id": 200785772,
+   "lat": 46.58777,
+   "lon": 12.25831,
+   "tags": {
+    "name": "Ristorante Alla Baita"
+   },
+   "alpentrail": {
+    "valley": "misurina",
+    "place": "pine_hut",
+    "shown_as": "Alla Baita"
+   }
+  }
+ ]
+}

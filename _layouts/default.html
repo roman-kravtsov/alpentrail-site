@@ -1,0 +1,34 @@
+{%- assign t = site.data.text[page.lang] -%}
+{%- if page.lang == "de" -%}{%- assign other = "en" -%}{%- else -%}{%- assign other = "de" -%}{%- endif -%}
+{%- assign current = site.data.pages | where: "key", page.key | first -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · Alpentrail</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="#ece6da">
+<link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="alternate" hreflang="{{ other }}" href="{{ current[other] | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header>
+<a class="brand" href="{{ site.data.pages[0][page.lang] | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="44" height="44">Alpentrail</a>
+<a class="language" href="{{ current[other] | relative_url }}" lang="{{ other }}" hreflang="{{ other }}">{{ t.switch }}</a>
+</header>
+<main>
+<h1>{{ page.title }}</h1>
+{{ content }}
+</main>
+<footer>
+<nav aria-label="Alpentrail">
+{%- for p in site.data.pages %}
+<a href="{{ p[page.lang] | relative_url }}"{% if p.key == page.key %} aria-current="page"{% endif %}>{{ t[p.key] }}</a>
+{%- endfor %}
+</nav>
+</footer>
+</body>
+</html>

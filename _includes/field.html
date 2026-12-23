@@ -1,0 +1,7 @@
+{%- assign t = site.data.text[page.lang] -%}
+{%- assign key = include.key -%}
+{%- if key == "country" and page.lang == "de" -%}{%- assign value = site.contact.country_de -%}{%- else -%}{%- assign value = site.contact[key] -%}{%- endif -%}
+{%- assign gap = "missing_" | append: include.gap -%}
+{%- if value and value != "" -%}
+{%- if key == "email" -%}<a href="mailto:{{ value }}">{{ value }}</a>{%- else -%}{{ value | escape }}{%- endif -%}
+{%- else -%}<mark>{{ t[gap] }}</mark>{%- endif -%}

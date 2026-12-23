@@ -1,0 +1,28 @@
+en:
+  home: Support
+  privacy: Privacy policy
+  imprint: Legal notice
+  map: Map data
+  switch: Deutsch
+  updated: Last updated
+  missing_name: "[your full name]"
+  missing_street: "[street and number]"
+  missing_city: "[postcode and town]"
+  missing_country: "[country]"
+  missing_email: "[support email]"
+  missing_phone: "[phone number]"
+  missing_provider: "[email provider]"
+de:
+  home: Hilfe
+  privacy: Datenschutz
+  imprint: Impressum
+  map: Kartendaten
+  switch: English
+  updated: Stand
+  missing_name: "[Vor- und Nachname]"
+  missing_street: "[Straße und Hausnummer]"
+  missing_city: "[PLZ und Ort]"
+  missing_country: "[Land]"
+  missing_email: "[Support-E-Mail]"
+  missing_phone: "[Telefonnummer]"
+  missing_provider: "[E-Mail-Anbieter]"

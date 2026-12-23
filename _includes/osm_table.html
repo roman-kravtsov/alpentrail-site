@@ -1,0 +1,7 @@
+<table>
+<thead><tr><th>{{ include.region }}</th><th>{{ include.place }}</th></tr></thead>
+<tbody>
+{%- for r in site.data.regions %}{% for p in r.places %}
+<tr><td>{% if forloop.first %}<a href="{{ '/data/osm/' | append: r.file | relative_url }}" download>{{ r[page.lang] }}</a>{% endif %}</td><td><a href="https://www.openstreetmap.org/{{ p.type }}/{{ p.id }}">{{ p.shown }}</a>{% if p.shown != p.osm %}<br><span class="updated">OpenStreetMap: {{ p.osm }}</span>{% endif %}</td></tr>
+{%- endfor %}{% endfor %}
+</tbody></table>

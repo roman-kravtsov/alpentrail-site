@@ -1,0 +1,4 @@
+- { key: home, en: /, de: /de/ }
+- { key: privacy, en: /privacy/, de: /de/privacy/ }
+- { key: imprint, en: /imprint/, de: /de/imprint/ }
+- { key: map, en: /map-data/, de: /de/map-data/ }
