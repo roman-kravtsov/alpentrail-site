@@ -8,15 +8,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }} · Alpentrail</title>
 <meta name="description" content="{{ page.description }}">
-<meta name="theme-color" content="#ece6da">
+<meta name="theme-color" content="#5f9fd0">
 <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
 <link rel="alternate" hreflang="{{ other }}" href="{{ current[other] | relative_url }}">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ '/assets/fonts/overpass-latin-800-normal.woff2' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
-<body>
+<body{% if page.key == "home" %} class="home"{% endif %}>
 <header>
-<a class="brand" href="{{ site.data.pages[0][page.lang] | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="44" height="44">Alpentrail</a>
+{% include map.html %}
+<a class="brand" href="{{ site.data.pages[0][page.lang] | relative_url }}">Alpentrail</a>
 <a class="language" href="{{ current[other] | relative_url }}" lang="{{ other }}" hreflang="{{ other }}">{{ t.switch }}</a>
 </header>
 <main>

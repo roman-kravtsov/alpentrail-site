@@ -3,7 +3,7 @@ layout: default
 lang: en
 key: home
 permalink: /
-title: Alpentrail support
+title: Support
 description: Help with the puzzle game Alpentrail and how to reach its developer.
 ---
 Write to {% include field.html key="email" gap="email" %}. Please add your iPhone model and the version shown at the bottom of Settings in the game. I usually answer within {{ site.reply_days }} working days.

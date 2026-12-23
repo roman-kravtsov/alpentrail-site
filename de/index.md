@@ -3,7 +3,7 @@ layout: default
 lang: de
 key: home
 permalink: /de/
-title: Hilfe zu Alpentrail
+title: Hilfe
 description: Hilfe zum Puzzlespiel Alpentrail und Kontakt zum Entwickler.
 ---
 Schreib an {% include field.html key="email" gap="email" %}. Nenne bitte dein iPhone-Modell und die Version, die im Spiel unten in den Einstellungen steht. Ich antworte in der Regel innerhalb von {{ site.reply_days }} Werktagen.
